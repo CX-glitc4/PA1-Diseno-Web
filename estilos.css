@@ -1,0 +1,146 @@
+/* 1. Configuración del Fondo y Contenedor Principal */
+body {
+    background-image: url(img/fondo.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+}
+
+.contenedor-principal {
+    background-color: rgba(255, 255, 255, 0.95);
+    width: 850px;
+    padding: 40px;
+    border: 1px solid #ccc;
+    box-shadow: 0px 0px 20px rgba(0,0,0,0.2);
+}
+
+/* 2. Header con Flexbox */
+.header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.logo { 
+    width: 90px; 
+    border-radius: 50%; 
+}
+
+.titulo-celeste {
+    color: #00aaff;
+    font-size: 2.2em;
+    font-weight: bold;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #999;
+    margin: 20px 0;
+}
+
+/* 3. Definiciones y Flexbox (Tarjetas superiores) */
+.flex-container {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    margin: 20px 0;
+}
+
+.card {
+    flex: 1;
+    padding: 15px;
+    border: 1px solid #888;
+    border-radius: 5px;
+    text-align: left; /* Alineación de párrafo según diseño */
+    box-shadow: 3px 3px 6px rgba(0,0,0,0.1);
+    background-color: #fff;
+}
+
+/* Colores de bordes superiores para las definiciones */
+.card-html { border-top: 8px solid #e34f26; }
+.card-css { border-top: 8px solid #1572b6; }
+.card-js { border-top: 8px solid #f0db4f; }
+
+.icon-tech { 
+    display: block;
+    margin: 15px auto 0 auto;
+    width: 70px; 
+}
+
+/* 4. Analogía de la Casa (Tarjetas inferiores) */
+.card-outline {
+    flex: 1;
+    border: 2px solid;
+    border-radius: 5px;
+    overflow: hidden;
+    background-color: #f9f9f9;
+}
+
+.header-card {
+    color: white;
+    font-weight: bold;
+    padding: 8px;
+    text-align: center;
+}
+
+.card-body {
+    padding: 10px;
+    font-size: 0.9em;
+}
+
+/* Colores específicos de la analogía */
+.border-red { border-color: #c0392b; }
+.bg-red { background-color: #c0392b; }
+
+.border-blue { border-color: #2980b9; }
+.bg-blue { background-color: #2980b9; }
+
+.border-green { border-color: #27ae60; }
+.bg-green { background-color: #27ae60; }
+
+/* 5. Ajuste de la imagen de las casitas (Achicada) */
+.centro {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.img-analogia {
+    width: 45%; /* Tamaño ajustado para que sea más pequeña */
+    height: auto;
+    /* Si quieres que se vea exactamente como la muestra, sin borde: */
+    border: none; 
+}
+
+/* 6. Sección de Resumen con Sombra */
+.resumen {
+    margin-top: 30px;
+}
+
+.caja-sombra {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    box-shadow: 8px 8px 15px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* 7. Formatos de Texto */
+h3 {
+    margin-bottom: 10px;
+}
+
+mark {
+    background-color: yellow;
+    font-weight: bold;
+    padding: 0 2px;
+}
+
+p {
+    line-height: 1.5;
+    color: #333;
+}
